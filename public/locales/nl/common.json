@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Sign out"
+        "signout": "Uitloggen",
+        "loginRequired": "Inloggen vereist",
+        "loginDescription": "Log in om uw dashboard te bekijken.",
+        "signIn": "Inloggen",
+        "password": "Wachtwoord",
+        "loginVia": "Inloggen via {{provider}}",
+        "redirecting": "Doorverwijzen naar {{provider}}",
+        "invalidPassword": "Ongeldig wachtwoord. Probeer het opnieuw.",
+        "authenticationError": "Verificatiefout",
+        "authenticationErrorDescription": "Authenticatie is uitgeschakeld of onjuist geconfigureerd."
     },
     "widget": {
         "missing_type": "Ontbrekende Widget Type: {{type}}",
@@ -40,8 +49,8 @@
     },
     "search": {
         "placeholder": "Zoeken…",
-        "provider": "Search engine: {{name}}",
-        "select_provider": "Select search engine"
+        "provider": "Zoekmachine: {{name}}",
+        "select_provider": "Selecteer zoekmachine"
     },
     "resources": {
         "cpu": "CPU",
@@ -100,11 +109,11 @@
         "not_found": "Niet Gevonden",
         "exited": "Gestopt",
         "partial": "Gedeeltelijk",
-        "created": "Created",
-        "paused": "Paused",
-        "restarting": "Restarting",
-        "removing": "Removing",
-        "dead": "Dead"
+        "created": "Aangemaakt",
+        "paused": "Gepauzeerd",
+        "restarting": "Herstarten",
+        "removing": "Bezig met verwijderen",
+        "dead": "Dood"
     },
     "ping": {
         "error": "Fout",
@@ -254,17 +263,18 @@
         "download": "Download",
         "upload": "Upload",
         "leech": "Leech",
-        "seed": "Delen"
+        "seed": "Delen",
+        "complete": "Complete"
     },
     "qui": {
         "leech": "Leech",
         "download": "Download",
         "seed": "Seed",
         "upload": "Upload",
-        "total": "Total",
-        "errored": "Errored",
-        "ratio": "Ratio",
-        "freeSpace": "Free"
+        "total": "Totaal",
+        "errored": "Mislukt",
+        "ratio": "Verhouding",
+        "freeSpace": "Vrij"
     },
     "qnap": {
         "cpuUsage": "CPU Verbruik",
@@ -358,7 +368,10 @@
     "portainer": {
         "running": "Actief",
         "stopped": "Gestopt",
-        "total": "Totaal"
+        "total": "Totaal",
+        "applications": "Applicaties",
+        "services": "Diensten",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Gedownload",
@@ -1131,7 +1144,15 @@
         "cpu": "CPU",
         "memory": "GEH",
         "disk": "Schijf",
-        "network": "NET"
+        "network": "NET",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Uptime",
+        "services": "Services",
+        "updates": "Updates",
+        "battery": "Battery",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Apps",

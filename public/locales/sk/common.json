@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Odhlásiť sa"
+        "signout": "Odhlásiť sa",
+        "loginRequired": "Vyžaduje sa prihlásenie",
+        "loginDescription": "Prihláste sa, aby ste mohli zobraziť svoj ovládací panel.",
+        "signIn": "Prihlásiť sa",
+        "password": "Heslo",
+        "loginVia": "Prihlásiť sa cez {{provider}}",
+        "redirecting": "Presmerovanie na {{provider}}",
+        "invalidPassword": "Neplatné heslo. Skúste to prosím znova.",
+        "authenticationError": "Chyba overenia",
+        "authenticationErrorDescription": "Auth is disabled or misconfigured."
     },
     "widget": {
         "missing_type": "Chýba typ widgetu: {{type}}",
@@ -254,16 +263,17 @@
         "download": "Download",
         "upload": "Nahrávanie",
         "leech": "Leech",
-        "seed": "Seed"
+        "seed": "Seed",
+        "complete": "Complete"
     },
     "qui": {
         "leech": "Leech",
         "download": "Download",
         "seed": "Seed",
         "upload": "Upload",
-        "total": "Total",
+        "total": "Celkom",
         "errored": "Errored",
-        "ratio": "Ratio",
+        "ratio": "Pomer",
         "freeSpace": "Free"
     },
     "qnap": {
@@ -358,7 +368,10 @@
     "portainer": {
         "running": "Beží",
         "stopped": "Zastavené",
-        "total": "Celkom"
+        "total": "Celkom",
+        "applications": "Aplikácie",
+        "services": "Služby",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Downloaded",
@@ -791,7 +804,7 @@
         "processing": "Processing",
         "processed": "Spracované",
         "time": "Čas",
-        "failed": "Failed"
+        "failed": "Zlyhalo"
     },
     "firefly": {
         "networth": "Net Worth",
@@ -990,8 +1003,8 @@
     },
     "netbird": {
         "online": "Online Peers",
-        "users": "Users",
-        "login_expired": "Login Expired"
+        "users": "Používateľov",
+        "login_expired": "Prihlásenie vypršalo"
     },
     "netdata": {
         "warnings": "Upozornenia",
@@ -1131,7 +1144,15 @@
         "cpu": "CPU",
         "memory": "RAM",
         "disk": "Disk",
-        "network": "NET"
+        "network": "NET",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Dostupnosť",
+        "services": "Služby",
+        "updates": "Aktualizácie",
+        "battery": "Batéria",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Apps",

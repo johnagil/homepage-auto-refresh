@@ -21,13 +21,22 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Encerrar Sessão"
+        "signout": "Encerrar Sessão",
+        "loginRequired": "‘Login’ Necessário",
+        "loginDescription": "Faça o ‘login’ para visualizar seu painel.",
+        "signIn": "Registrar",
+        "password": "Senha",
+        "loginVia": "Entrar via {{provider}}",
+        "redirecting": "Redirecionando para {{provider}}",
+        "invalidPassword": "Senha inválida. Por favor, tente novamente.",
+        "authenticationError": "Erro de autenticação",
+        "authenticationErrorDescription": "Autenticação está desativada ou mal configurada."
     },
     "widget": {
-        "missing_type": "Tipo de Widget ausente: {{type}}",
+        "missing_type": "Categoria de ‘Widget’ ausente: {{type}}",
         "api_error": "Erro da API",
         "information": "Informação",
-        "status": "Status",
+        "status": "‘Status’",
         "url": "Endereço URL",
         "raw_error": "Erro Bruto",
         "response_data": "Dados de Resposta"
@@ -254,15 +263,16 @@
         "download": "Descarregar",
         "upload": "Carregar",
         "leech": "Leech",
-        "seed": "Seed"
+        "seed": "Seed",
+        "complete": "Complete"
     },
     "qui": {
         "leech": "Leech",
-        "download": "Download",
+        "download": "Baixar",
         "seed": "Seed",
         "upload": "Upload",
         "total": "Total",
-        "errored": "Errored",
+        "errored": "Falhou",
         "ratio": "Ratio",
         "freeSpace": "Free"
     },
@@ -358,7 +368,10 @@
     "portainer": {
         "running": "Executando",
         "stopped": "Parado",
-        "total": "Total"
+        "total": "Total",
+        "applications": "Applications",
+        "services": "Serviços",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Baixado",
@@ -791,7 +804,7 @@
         "processing": "Processando",
         "processed": "Processado",
         "time": "Hora",
-        "failed": "Failed"
+        "failed": "Falhou"
     },
     "firefly": {
         "networth": "Valor Líquido",
@@ -871,12 +884,12 @@
         "finished": "Finalizado"
     },
     "bookorbit": {
-        "books": "Books",
-        "authors": "Authors",
-        "series": "Series",
-        "storage": "Storage",
-        "reading": "Reading",
-        "finished": "Finished"
+        "books": "Livros",
+        "authors": "Autores",
+        "series": "Séries",
+        "storage": "Armazenamento",
+        "reading": "Lendo",
+        "finished": "Finalizado"
     },
     "jdownloader": {
         "downloadCount": "Fila de espera",
@@ -990,8 +1003,8 @@
     },
     "netbird": {
         "online": "Online Peers",
-        "users": "Users",
-        "login_expired": "Login Expired"
+        "users": "Usuários",
+        "login_expired": "‘Login’ Expirado"
     },
     "netdata": {
         "warnings": "Alertas",
@@ -1131,7 +1144,15 @@
         "cpu": "CPU",
         "memory": "MEM.",
         "disk": "Disco",
-        "network": "Rede"
+        "network": "Rede",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Uptime",
+        "services": "Serviços",
+        "updates": "Updates",
+        "battery": "Battery",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Aplicativos",

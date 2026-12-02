@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Cerrar sesión"
+        "signout": "Cerrar sesión",
+        "loginRequired": "Se requiere inicio de sesión",
+        "loginDescription": "Inicia sesión para ver tu panel de control.",
+        "signIn": "Registrarse",
+        "password": "Contraseña",
+        "loginVia": "Iniciar sesión vía {{provider}}",
+        "redirecting": "Redirigiendo a {{provider}}",
+        "invalidPassword": "Contraseña incorrecta. Inténtelo de nuevo.",
+        "authenticationError": "Error de autenticación",
+        "authenticationErrorDescription": "La autenticación está deshabilitada o mal configurada."
     },
     "widget": {
         "missing_type": "Falta el tipo de widget: {{type}}",
@@ -254,7 +263,8 @@
         "download": "Descarga",
         "upload": "Subida",
         "leech": "Descargando",
-        "seed": "Semillas"
+        "seed": "Semillas",
+        "complete": "Complete"
     },
     "qui": {
         "leech": "Sanguijuela",
@@ -358,7 +368,10 @@
     "portainer": {
         "running": "En ejecución",
         "stopped": "Detenido",
-        "total": "Total"
+        "total": "Total",
+        "applications": "Aplicaciones",
+        "services": "Servicios",
+        "namespaces": "Espacios de nombres"
     },
     "suwayomi": {
         "download": "Descargado",
@@ -989,9 +1002,9 @@
         "totalCapacity": "Capacidad total"
     },
     "netbird": {
-        "online": "Online Peers",
-        "users": "Users",
-        "login_expired": "Login Expired"
+        "online": "Dispositivos conectados",
+        "users": "Usuarios",
+        "login_expired": "La sesión ha caducado"
     },
     "netdata": {
         "warnings": "Advertencias",
@@ -1131,7 +1144,15 @@
         "cpu": "CPU",
         "memory": "MEM",
         "disk": "Disco",
-        "network": "RED"
+        "network": "RED",
+        "temp": "Temperatura",
+        "load": "Carga",
+        "gpu": "GPU",
+        "uptime": "Tiempo activo",
+        "services": "Servicios",
+        "updates": "Actualizaciones",
+        "battery": "Batería",
+        "agent": "Agente"
     },
     "argocd": {
         "apps": "Apps",
